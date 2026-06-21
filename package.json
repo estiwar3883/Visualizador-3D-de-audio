@@ -1,0 +1,26 @@
+{
+  "name": "proyecto-wow-dual",
+  "version": "1.0.0",
+  "description": "Visualizador 3D interactivo de audio con modo demo y soporte Vite/Webpack.",
+  "scripts": {
+    "dev": "vite",
+    "dev:vite": "vite",
+    "preview": "vite preview",
+    "build": "vite build",
+    "build:vite": "vite build",
+    "dev:webpack": "webpack serve --config webpack.config.js",
+    "build:webpack": "webpack --config webpack.config.js"
+  },
+  "devDependencies": {
+    "css-loader": "^6.8.1",
+    "html-webpack-plugin": "^5.5.3",
+    "style-loader": "^3.3.3",
+    "vite": "^5.4.21",
+    "webpack": "^5.89.0",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^4.15.1"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Visualizador 3D interactivo de audio con modo demo y controles de sensibilidad." />
+    <title>Waveform Studio</title>
+</head>
+<body>
+    <div class="glass-panel" id="ui-panel">
+        <div class="ui-content">
+            <h1>Waveform Studio</h1>
+            <p class="mono subtitle">Visualiza audio en 3D con modo en vivo o demo.</p>
+
+            <div class="status-row">
+                <span class="mono label">STATUS</span>
+                <strong id="status">IDLE</strong>
+            </div>
+
+            <div class="status-row">
+                <span class="mono label">FEED</span>
+                <span id="data-log" class="mono">>>> AGUARDANDO ENTRADA...</span>
+            </div>
+
+            <div class="control-group">
+                <button id="startButton" class="control-button">INICIAR MICROFONO</button>
+                <button id="demoButton" class="control-button secondary">INICIAR DEMO</button>
+            </div>
+
+            <label class="control-label mono" for="sensitivity">Sensibilidad</label>
+            <input id="sensitivity" type="range" min="1" max="10" value="6" />
+
+            <div class="info-text mono">
+                Puedes mover la cámara con el ratón o tocar los botones para explorar la animación.
+            </div>
+        </div>
+    </div>
+
+    <div id="container-3d"></div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
